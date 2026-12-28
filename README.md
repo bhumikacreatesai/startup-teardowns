@@ -4,9 +4,12 @@ Short, public-information analyses of how growing Indian brands market themselve
 
 > Independent analyses based on public information. Not affiliated with any brand covered here.
 
-| # | Brand | Area | Folder |
-|---|---|---|---|
-| 01 | BLUORNG | Instagram / social media | [01-bluorng-instagram](01-bluorng-instagram) |
+## Projects
+
+| # | Project | Brand | What I looked at | Folder |
+|---|---|---|---|---|
+| 01 | **Social Media Project** | BLUORNG | Instagram: 12 latest posts, engagement, content pillars, captions | [01-bluorng-instagram](01-bluorng-instagram) |
+| 02 | **SEO Project** | Salt Oral Care | Website: Google indexing, titles, headings, mobile speed, images, keywords, blog | [02-salt-seo](02-salt-seo) |
 
 ## Rules I follow
 
