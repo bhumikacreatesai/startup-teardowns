@@ -1,0 +1,8 @@
+check_no,check,what_i_saw,source,date
+1,Indexing,"site: search shows about 166 results (Google's estimate). Homepage comes first. Internal pages such as /search and /collections/all also show up",Google site: search,2026-12-21
+2,Titles and meta descriptions,"18 pages sampled. All titles are different. 9 titles are over 60 characters. The Kids collection title is only 'Kids' and has no meta description. 5 of 6 product pages have meta descriptions of about 320 characters",Page source,2026-12-21
+3,H1 heading,"One H1 on the homepage, placed on the logo. Its text is only the brand name, with no product word such as toothpaste or mouthwash",Page source,2026-12-21
+4,Mobile speed,"Lab performance score 89 and 65 in two runs. SEO 100, Accessibility 90 to 93, Best Practices 73. Real users: LCP 1.3 s, INP 125 ms, CLS 0.11. Core Web Vitals: Failed (CLS)",PageSpeed Insights,2026-12-21
+5,Images,"Homepage has 136 images, 83 with alt text and 53 with empty alt. 125 are lazy-loaded. The 55 loaded images were about 1.9 MB, mostly PNG",Homepage in browser,2026-12-21
+6,Keywords,"5 phrases searched on Google. Salt was seen for 1 of them, the one with the lowest search volume",Google search and Ubersuggest,2026-12-21
+7,Content,"Blog page 1 has 10 articles. From titles and URLs, 1 looks like a question people search. An FAQ page exists",Blog page /blogs/news,2026-12-21
