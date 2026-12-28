@@ -1,6 +1,6 @@
-# Teardown 01: BLUORNG on Instagram
+# Social Media Project: BLUORNG on Instagram
 
-> Independent analysis based on public information. Not affiliated with BLUORNG.
+> Teardown 01. Independent analysis based on public information. Not affiliated with BLUORNG.
 
 A look at what the Instagram account of the Indian streetwear brand BLUORNG (about 295K followers) does well, and what it could try next. I used only public data: the profile, the 12 latest posts, their public likes, comments and reel views, and the captions.
 
